@@ -46,9 +46,9 @@ The workflows include configurable thresholds, setup documentation and public te
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
 
-## 📊 GitHub Analytics
+<!--## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maryam-dv79&show_icons=true&theme=default&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maryam-dv79&show_icons=true&theme=default&hide_border=true) -->
 <!-- Optional: add your public LinkedIn URL and professional contact details here. -->
 <!-- Optional GitHub analytics: external cards may be unavailable or rate-limited.
 ## 📊 GitHub Analytics
