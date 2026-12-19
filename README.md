@@ -24,7 +24,7 @@ I build data-driven SEO workflows that turn search performance data into actiona
 
 ## 📌 Featured Projects
 
-### [n8n Workflow Portfolio](https://github.com/maryam-dv79/n8n-workflow-portfolio)
+### [n8n Workflow Portfolio](https://github.com/maryam-davoodi/n8n-workflow-portfolio)
 
 A collection of reusable SEO automation workflows built with n8n.
 
@@ -48,11 +48,11 @@ The workflows include configurable thresholds, setup documentation and public te
 
 <!--## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maryam-dv79&show_icons=true&theme=default&hide_border=true) -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maryam-davoodi&show_icons=true&theme=default&hide_border=true) -->
 <!-- Optional: add your public LinkedIn URL and professional contact details here. -->
 <!-- Optional GitHub analytics: external cards may be unavailable or rate-limited.
 ## 📊 GitHub Analytics
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=maryam-dv79&show_icons=true&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=maryam-davoodi&show_icons=true&hide_border=true)
 -->
 
 ---
